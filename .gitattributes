@@ -1,0 +1,7 @@
+# Keep line endings right for each operating system's launcher, whatever the contributor uses.
+* text=auto
+*.sh       text eol=lf
+*.command  text eol=lf
+*.bat      text eol=crlf
+*.ps1      text eol=crlf
+*.gguf     binary

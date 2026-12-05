@@ -1,0 +1,65 @@
+# Model files: large, and each has its own license. Only llm-models/README.md is tracked.
+*.gguf
+*.gguf.*
+llm-models/*
+!llm-models/README.md
+
+# Unfinished browser downloads
+*.crdownload
+*.part
+*.partial
+*.download
+
+# Created at run time: private Node.js, llama.cpp engine, logs, settings
+app-data/
+
+# Node
+node_modules/
+npm-debug.log*
+.npm/
+
+# Python virtual environments and caches (e.g. for the Hugging Face CLI)
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+api-key
+*.key
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*~
+
+# Editors
+.vscode/
+.idea/
+*.code-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+.Trash-*
+.fuse_hidden*
+.nfs*
